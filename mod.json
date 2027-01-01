@@ -1,0 +1,19 @@
+
+{
+    "geode": "4.0.0",
+    "gd": {
+        "win": "2.2074",
+        "android": "2.2091"
+    },
+    "id": "noctaly.nong-mashup-sync-tuner",
+    "name": "NONG & Mashup Sync Tuner",
+    "version": "1.0.0",
+    "developer": "Noctaly",
+    "description": "An in-game NONG and mashup audio synchronization tuner with live offset and playback speed controls.",
+    "repository": "https://github.com/noctalyGDpro/NONG-Mashup-Sync-Tuner",
+    "tags": [
+        "enhancement",
+        "offline"
+    ],
+    "settings": {}
+}
